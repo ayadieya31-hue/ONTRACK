@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" fill="none">
+  <rect width="360" height="320" rx="18" fill="#F6E9FD"/>
+  <!-- Desk legs -->
+  <path d="M58 172H228V182H58V172Z" fill="#181715"/>
+  <path d="M74 182V256M212 182V256M196 182V244" stroke="#181715" stroke-width="5" stroke-linecap="round"/>
+  <!-- Chair -->
+  <path d="M84 188C84 176 92 168 104 168H126C136 168 140 176 140 190V214H84V188Z" fill="#181715"/>
+  <path d="M104 214V258M88 258H128" stroke="#181715" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Student body with yellow hoodie -->
+  <path d="M82 142C72 154 78 174 96 186L134 190L148 164L128 134C116 122 94 128 82 142Z" fill="#FEF060" stroke="#181715" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M98 156L134 168L158 164" stroke="#181715" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Hoodie collar & head -->
+  <path d="M106 124C100 129 98 138 106 144C115 148 127 142 132 134" fill="#FEF060" stroke="#181715" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="117" cy="108" r="17" fill="#FFFFFF" stroke="#181715" stroke-width="3"/>
+  <path d="M102 103C105 90 124 88 132 100C134 106 131 114 126 116C125 107 116 105 108 108C104 109 102 106 102 103Z" fill="#FFFFFF" stroke="#181715" stroke-width="2.6"/>
+  <path d="M106 94C112 87 125 89 130 96" stroke="#181715" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Student pants/legs -->
+  <path d="M126 186L156 196L154 248" stroke="#181715" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M148 248H166" stroke="#181715" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Laptop -->
+  <path d="M150 170H194L204 120H156L150 170Z" fill="#FFFFFF" stroke="#181715" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M142 170H200" stroke="#181715" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="163" y="131" width="32" height="21" rx="3" fill="#F6E9FD" stroke="#181715" stroke-width="2.2"/>
+  <path d="M167 137H190M167 143H184" stroke="#181715" stroke-width="2" stroke-linecap="round"/>
+  <!-- OnTrack Sparky mascot pointing with pointer -->
+  <path d="M201 139L252 149" stroke="#181715" stroke-width="3" stroke-linecap="round"/>
+  <path d="M258 148L240 144C237 148 238 153 243 155L260 158" fill="#FFFFFF" stroke="#181715" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Mascot head & body -->
+  <path d="M262 146C259 167 256 194 260 218L272 252M296 206L302 252" stroke="#181715" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M260 148C258 168 258 192 262 214L274 218L278 248H288L285 212L298 208L304 248H314L312 190C312 170 302 154 289 144" fill="#FFFFFF" stroke="#181715" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Mascot tail -->
+  <path d="M312 184C324 182 329 170 326 159C321 165 316 172 310 176" fill="#FFFFFF" stroke="#181715" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Mascot dog head -->
+  <path d="M254 128C250 120 256 108 270 107C282 106 293 114 295 126C296 135 289 144 277 146C265 147 256 141 254 134L243 132C241 129 243 124 248 124L254 128Z" fill="#FFFFFF" stroke="#181715" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Floppy ear -->
+  <path d="M279 114C287 115 294 126 292 136C290 141 283 141 281 135C279 128 278 121 279 114Z" fill="#FFFFFF" stroke="#181715" stroke-width="2.6"/>
+  <!-- Eye, nose, smile -->
+  <circle cx="263" cy="120" r="2.3" fill="#181715"/>
+  <circle cx="244" cy="127" r="3" fill="#181715"/>
+  <path d="M251 134C256 137 261 136 265 133" stroke="#181715" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Collar -->
+  <path d="M261 144C271 148 282 146 289 142" stroke="#181715" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

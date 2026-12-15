@@ -1,0 +1,172 @@
+html[data-theme="dark"]{color-scheme:dark;--theme-page:#191817;--theme-panel:#211f1d;--theme-surface:#292725;--theme-surface-raised:#302e2b;--theme-line:#403d39;--theme-text:#f4f1ea;--theme-muted:#b4aea4;--theme-input:#242220}
+html[data-theme="light"]{color-scheme:light;--theme-page:#f8f7f1;--theme-panel:#f8f7f1;--theme-surface:#fff;--theme-surface-raised:#eeece5;--theme-line:#e6e3dc;--theme-text:#191817;--theme-muted:#77736b;--theme-input:#fff}
+
+.theme-picker{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:3px -2px -2px;padding:9px 2px 0;border-top:1px solid #e6e3dc}
+.theme-picker-label{font-size:12px;color:inherit}
+.theme-picker-options{display:flex;gap:3px;padding:3px;border-radius:12px;background:#eeece5}
+.theme-picker-options button{width:31px;height:31px;display:grid;place-items:center;border:0;border-radius:9px;background:transparent;color:#6f6a62;font-size:16px;cursor:pointer}
+.theme-picker-options button[aria-pressed="true"]{background:#191817;color:#fff;box-shadow:0 1px 3px #0002}
+.theme-picker-options button:focus-visible{outline:2px solid #b98bc5;outline-offset:2px}
+.rail-profile-menu{position:fixed;left:80px;bottom:14px}
+@media(max-width:700px){.rail-profile-menu{left:auto;right:10px;bottom:calc(76px + env(safe-area-inset-bottom))}}
+@media(max-width:800px){.studyset-app-shell .rail-profile-menu{left:auto;right:10px;bottom:calc(76px + env(safe-area-inset-bottom))}}
+
+html[data-theme="dark"] body{background:var(--theme-page);color:var(--theme-text)}
+html[data-theme="dark"] .platform-shell{background:var(--theme-page);color:var(--theme-text)}
+html[data-theme="dark"] .platform-main,html[data-theme="dark"] .platform-topbar,html[data-theme="dark"] .studio-scrollable-content{background:var(--theme-page);color:var(--theme-text)}
+html[data-theme="dark"] .platform-topbar{border-color:var(--theme-line)}
+html[data-theme="dark"] .platform-topbar .topbar-context,html[data-theme="dark"] .platform-topbar button{color:var(--theme-text)}
+html[data-theme="dark"] .topbar-upgrade{background:#14556a;color:#f3fcff}
+html[data-theme="dark"] .topbar-timer,html[data-theme="dark"] .topbar-square-action,html[data-theme="dark"] .topbar-share{background:#302e2b;color:var(--theme-text)}
+html[data-theme="dark"] .platform-sidebar{background:#111110}
+html[data-theme="dark"] .platform-chat-panel,html[data-theme="dark"] .studyset-chat-panel{background:var(--theme-panel);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .student-app-shell .floating-chat-open,html[data-theme="dark"] .student-app-shell .studyset-chat-rail,html[data-theme="dark"] .student-app-shell .calendar-reopen-chat{background:var(--theme-panel);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .chat-panel-header,html[data-theme="dark"] .studyset-chat-header{border-color:var(--theme-line)}
+html[data-theme="dark"] .chat-panel-header button,html[data-theme="dark"] .studyset-chat-header button,html[data-theme="dark"] .studyset-chat-title{color:var(--theme-text)!important}
+html[data-theme="dark"] .chat-panel-body>p,html[data-theme="dark"] .studyset-chat-suggestions .chat-view-more,html[data-theme="dark"] .studyfetch-highlights-section>p{color:var(--theme-muted)}
+html[data-theme="dark"] .studyset-chat-suggestions>button:not(.chat-view-more),html[data-theme="dark"] .chat-suggestions button{background:var(--theme-surface);color:var(--theme-muted);border-color:var(--theme-line)}
+html[data-theme="dark"] .studyset-chat-pills button,html[data-theme="dark"] .studyset-guided-session,html[data-theme="dark"] .study-topic-show-more,html[data-theme="dark"] .study-plan-toggle{background:var(--theme-surface-raised);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .studyset-chat-composer,html[data-theme="dark"] .chat-panel-form{background:var(--theme-surface);border-color:var(--theme-line)}
+html[data-theme="dark"] .studyset-chat-composer textarea,html[data-theme="dark"] .chat-panel-form textarea{color:var(--theme-text)}
+html[data-theme="dark"] .studyset-chat-messages p{background:var(--theme-surface-raised);color:var(--theme-text)}
+html[data-theme="dark"] .studyset-chat-messages p.user{background:#49374d}
+html[data-theme="dark"] .studyset-chat-composer>button[type=submit]{background:#f1eee7;color:#171615}
+html[data-theme="dark"] .studyset-chat-rail{background:var(--theme-panel);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .studyfetch-section-title h2,html[data-theme="dark"] .study-topic-feature-heading h3,html[data-theme="dark"] .studyfetch-widgets-grid h2{color:var(--theme-text)}
+html[data-theme="dark"] .studyfetch-section-title>button,html[data-theme="dark"] .studyfetch-widgets-grid button{background:var(--theme-surface);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .study-unit-tabs>button{background:var(--theme-panel);color:var(--theme-muted);border-color:var(--theme-line)}
+html[data-theme="dark"] .study-unit-tabs>button.active{background:var(--theme-surface-raised);color:var(--theme-text)}
+html[data-theme="dark"] .study-topic-feature{background:#29222c}
+html[data-theme="dark"] .study-topic-feature-heading small,html[data-theme="dark"] .study-topic-feature-heading small strong{color:#d5c7d9}
+html[data-theme="dark"] .study-topic-feature-heading>button{color:var(--theme-text)}
+html[data-theme="dark"] .study-topic-tool,html[data-theme="dark"] .studyfetch-action-card,html[data-theme="dark"] .studyfetch-material-card{background:var(--theme-surface);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .studyfetch-action-icon.neutral{background:#44413a;color:var(--theme-text)}
+html[data-theme="dark"] .material-preview{color:var(--theme-text);background:linear-gradient(135deg,#373633,#242321)}
+html[data-theme="dark"] .material-preview.preview-1,html[data-theme="dark"] .material-preview.preview-2,html[data-theme="dark"] .material-preview.preview-3,html[data-theme="dark"] .material-preview.preview-4{background:linear-gradient(145deg,#373633,#242321)}
+html[data-theme="dark"] .studyfetch-widgets-grid>section{background:var(--theme-panel)}
+html[data-theme="dark"] .study-plan-drawer{background:#222120;color:var(--theme-text);border-color:#3b3936}
+html[data-theme="dark"] .study-plan-drawer>header,html[data-theme="dark"] .study-plan-material-filter,html[data-theme="dark"] .study-plan-unit{border-color:#3c3936}
+html[data-theme="dark"] .study-plan-material-filter button{color:var(--theme-text);border-color:#494641}
+html[data-theme="dark"] .study-plan-topic{color:#e3dfd7}
+
+html[data-theme="dark"] .sets-page,html[data-theme="dark"] .home-page,html[data-theme="dark"] .platform-content-scroll{background:var(--theme-page);color:var(--theme-text)}
+html[data-theme="dark"] .sets-search,html[data-theme="dark"] .sets-search input,html[data-theme="dark"] .study-set-tile,html[data-theme="dark"] .new-set-card,html[data-theme="dark"] .material-tile,html[data-theme="dark"] .cards-table-container,html[data-theme="dark"] .flashcard-face,html[data-theme="dark"] .studio-tab-view.notes-view,html[data-theme="dark"] .studio-tab-view.quiz-view,html[data-theme="dark"] .studio-tab-view.tutor-view,html[data-theme="dark"] .studio-tab-view.audio-view,html[data-theme="dark"] .studio-tab-view.tests-view,html[data-theme="dark"] .studio-tab-view.arcade-view,html[data-theme="dark"] .studio-tab-view.calendar-view{background:var(--theme-panel);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .sets-search input,html[data-theme="dark"] .studyset-chat-composer textarea{color:var(--theme-text)}
+html[data-theme="dark"] .soft-action,html[data-theme="dark"] .sets-sort,html[data-theme="dark"] .ctrl-btn,html[data-theme="dark"] .ctrl-icon-btn,html[data-theme="dark"] .calendar-view-switch{background:var(--theme-surface-raised);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .solid-action,html[data-theme="dark"] .studio-primary,html[data-theme="dark"] .primary-btn{background:#f1eee7;color:#181716}
+html[data-theme="dark"] .calendar-toolbar,html[data-theme="dark"] .calendar-main,html[data-theme="dark"] .calendar-grid,html[data-theme="dark"] .calendar-platform-main{background:var(--theme-page);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .calendar-today-button,html[data-theme="dark"] .calendar-settings-button,html[data-theme="dark"] .calendar-view-switch button.active,html[data-theme="dark"] .calendar-settings-popover,html[data-theme="dark"] .calendar-syllabus-card,html[data-theme="dark"] .calendar-event-modal,html[data-theme="dark"] .calendar-syllabus-modal,html[data-theme="dark"] .event-detail-modal{background:var(--theme-panel);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .calendar-settings-popover input,html[data-theme="dark"] .calendar-event-modal input,html[data-theme="dark"] .calendar-event-modal textarea,html[data-theme="dark"] .calendar-syllabus-modal input,html[data-theme="dark"] .calendar-syllabus-modal textarea{background:var(--theme-input);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .rail-profile-menu{background:#252422;color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .rail-profile-menu>span{color:var(--theme-muted)}
+html[data-theme="dark"] .rail-profile-menu>a,html[data-theme="dark"] .rail-profile-menu>button{background:#35332f;color:var(--theme-text)}
+html[data-theme="dark"] .theme-picker{border-color:var(--theme-line)}
+html[data-theme="dark"] .theme-picker-options{background:#191817}
+html[data-theme="dark"] .theme-picker-options button{color:#c2bcb3}
+html[data-theme="dark"] .theme-picker-options button[aria-pressed="true"]{background:#f1eee7;color:#191817}
+html[data-theme="dark"] .home-prompt-box,html[data-theme="dark"] .quick-action-card,html[data-theme="dark"] .course-empty-card,html[data-theme="dark"] .material-tile,html[data-theme="dark"] .activities-empty,html[data-theme="dark"] .announcement-list article,html[data-theme="dark"] .overview-content-card{background:var(--theme-panel);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .home-prompt-box textarea,html[data-theme="dark"] .sets-search input{background:transparent;color:var(--theme-text)}
+html[data-theme="dark"] .course-empty-card span,html[data-theme="dark"] .activities-empty span,html[data-theme="dark"] .announcement-list p,html[data-theme="dark"] .study-set-tile>small,html[data-theme="dark"] .new-set-card>small{color:var(--theme-muted)}
+html[data-theme="dark"] .new-set-cover{border-color:#55514a}
+html[data-theme="dark"] .new-set-cover b{background:var(--theme-surface);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .set-modal,html[data-theme="dark"] .set-modal>label input,html[data-theme="dark"] .set-modal>label select,html[data-theme="dark"] .set-modal>label textarea,html[data-theme="dark"] .calendar-event-modal,html[data-theme="dark"] .calendar-syllabus-modal{background:var(--theme-panel);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .set-modal>header,html[data-theme="dark"] .set-modal>footer{border-color:var(--theme-line)}
+html[data-theme="dark"] .calendar-workspace,html[data-theme="dark"] .calendar-center-panel,html[data-theme="dark"] .calendar-left-panel,html[data-theme="dark"] .calendar-chat-panel{background:var(--theme-page);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .calendar-day-headings,html[data-theme="dark"] .calendar-times{background:var(--theme-page);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .calendar-empty-overlay{background:var(--theme-panel);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .calendar-loading{background:#191817e8;color:var(--theme-muted)}
+html[data-theme="dark"] .calendar-export-button,html[data-theme="dark"] .calendar-connect-button,html[data-theme="dark"] .calendar-new-set-button{background:var(--theme-surface-raised);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .calendar-set-shortcut{background:var(--theme-surface);color:var(--theme-text)}
+html[data-theme="dark"] .calendar-mini-day:hover,html[data-theme="dark"] .calendar-month-date:hover{background:#393631}
+html[data-theme="dark"] .calendar-month-date.today{background:#f1eee7;color:#191817}
+html[data-theme="dark"] .calendar-month-date.selected:not(.today){box-shadow:inset 0 0 0 1px #f1eee7}
+html[data-theme="dark"] .syllabus-candidates{background:var(--theme-surface);color:var(--theme-text)}
+html[data-theme="dark"] .syllabus-candidates h3,html[data-theme="dark"] .syllabus-candidates>p{color:var(--theme-text)}
+html[data-theme="dark"] .syllabus-file-picker{background:var(--theme-surface);color:var(--theme-text);border-color:#68625a}
+html[data-theme="dark"] .calendar-cancel-button{color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .calendar-day-column,html[data-theme="dark"] .calendar-month-cell,html[data-theme="dark"] .calendar-hour-cell{border-color:var(--theme-line)}
+html[data-theme="dark"] .calendar-day-column.today{background:#292719}
+html[data-theme="dark"] .calendar-mini-day:hover,html[data-theme="dark"] .calendar-arrow-button:hover,html[data-theme="dark"] .calendar-settings-button:hover{background:var(--theme-surface-raised)}
+html[data-theme="dark"] .calendar-mini-day.selected,html[data-theme="dark"] .calendar-month-cell.today>span{background:#f1eee7;color:#191817}
+html[data-theme="dark"] .calendar-syllabus-card{background:var(--theme-panel);color:var(--theme-text)}
+html[data-theme="dark"] .calendar-today-button,html[data-theme="dark"] .calendar-settings-button,html[data-theme="dark"] .calendar-view-switch button.active{background:var(--theme-surface);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .calendar-add-button{background:#f1eee7;color:#191817}
+html[data-theme="dark"] .calendar-chat-panel>header{border-color:var(--theme-line)}
+html[data-theme="dark"] .calendar-chat-form,html[data-theme="dark"] .calendar-chat-messages p,html[data-theme="dark"] .calendar-settings-popover>a{background:var(--theme-surface);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .calendar-chat-form textarea,html[data-theme="dark"] .calendar-settings-popover input,html[data-theme="dark"] .calendar-event-modal input,html[data-theme="dark"] .calendar-event-modal textarea,html[data-theme="dark"] .calendar-syllabus-modal input,html[data-theme="dark"] .calendar-syllabus-modal textarea{background:var(--theme-input);color:var(--theme-text);border-color:var(--theme-line)}
+
+html[data-theme="dark"] .platform-shell *,html[data-theme="dark"] .calendar-page *{scrollbar-color:#514e49 transparent}
+html[data-theme="dark"] .study-plan-popover{background:#302e2a;border-color:#4a4640;color:#f0ede6}html[data-theme="dark"] .study-plan-popover>button:hover,html[data-theme="dark"] .study-plan-popover>button.selected{background:#454139}html[data-theme="dark"] .study-plan-pretest{background:#393632;color:#f0ede6}
+
+/* Appearance preferences */
+html[data-accent="lavender"]{--app-accent:#9862a8;--app-accent-soft:#f0e4f3}
+html[data-accent="ocean"]{--app-accent:#347f96;--app-accent-soft:#dff1f4}
+html[data-accent="sage"]{--app-accent:#518458;--app-accent-soft:#e5f1e3}
+html[data-accent="rose"]{--app-accent:#b25c79;--app-accent-soft:#f5e4eb}
+html[data-font="modern"] .platform-shell,html[data-font="modern"] .platform-shell :not(.study-timer-clock):not(code):not(pre):not(kbd){font-family:OnTrackInter,Inter,"Segoe UI",Arial,sans-serif!important}
+html[data-font="serif"] .platform-shell,html[data-font="serif"] .platform-shell :not(.study-timer-clock):not(code):not(pre):not(kbd){font-family:Georgia,"Times New Roman",serif!important}
+.app-icon{display:inline-block;flex:none;vertical-align:-.14em;overflow:visible;pointer-events:none}
+.rail-link.active:before{background:var(--app-accent)!important}
+.rail-link.active{color:var(--app-accent)!important}
+.platform-shell :is(.calendar-mini-day.selected,.calendar-month-cell.today>span){background:var(--app-accent);color:#fff}
+.platform-shell .study-unit-tabs>button.active{border-color:var(--app-accent);color:var(--app-accent)}
+.platform-shell .calendar-view-switch button.active{border-color:var(--app-accent);box-shadow:inset 0 0 0 1px var(--app-accent)}
+.platform-shell :is(button,a):focus-visible{outline:2px solid var(--app-accent);outline-offset:2px}
+.platform-shell .app-icon{color:inherit}
+.appearance-open-button{width:100%;display:flex;align-items:center;justify-content:center;gap:8px;min-height:36px;margin-top:9px;padding:7px 10px;border:1px solid var(--theme-line,#e6e3dc);border-radius:11px;background:var(--theme-surface,#fff);color:inherit;font-size:11px;cursor:pointer}
+.appearance-open-button:hover{background:var(--app-accent-soft)}
+.appearance-backdrop{position:fixed;z-index:10000;inset:0;display:grid;place-items:safe center;overflow:auto;padding:16px;background:#17151270;backdrop-filter:blur(5px)}
+.appearance-dialog{box-sizing:border-box;width:min(490px,100%);max-height:calc(100dvh - 32px);overflow:auto;padding:25px;border:1px solid var(--theme-line,#e6e3dc);border-radius:22px;background:var(--theme-panel,#f8f7f1);color:var(--theme-text,#191817);box-shadow:0 24px 70px #0003}
+.appearance-dialog>header{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;padding-bottom:18px;border-bottom:1px solid var(--theme-line,#e6e3dc)}
+.appearance-dialog>header h2{margin:5px 0;font:26px/1.15 OnTrackBitter,Georgia,serif;font-weight:400}
+.appearance-dialog>header p{margin:0;color:var(--theme-muted,#77736b);font-size:12px}
+.appearance-kicker{color:var(--app-accent);font-size:9px;font-weight:700;letter-spacing:1.4px}
+.appearance-dialog>header>button{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--theme-line,#e6e3dc);border-radius:50%;background:var(--theme-surface,#fff);color:inherit;cursor:pointer}
+.appearance-section{padding:17px 0 15px;border-bottom:1px solid var(--theme-line,#e6e3dc)}
+.appearance-section h3{margin:0 0 10px;font-size:12px;font-weight:650}
+.appearance-choice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.appearance-choice-grid button{height:58px;display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--theme-line,#e6e3dc);border-radius:13px;background:var(--theme-surface,#fff);color:inherit;font-size:11px;cursor:pointer}
+.appearance-choice-grid button.selected{border-color:var(--app-accent);background:var(--app-accent-soft);box-shadow:inset 0 0 0 1px var(--app-accent)}
+.appearance-accent-options{display:flex;gap:13px;align-items:center;padding:5px 2px}
+.appearance-accent-options button{width:31px;height:31px;border:3px solid var(--theme-panel,#fff);outline:1px solid var(--theme-line,#ddd);border-radius:50%;background:var(--swatch);cursor:pointer}
+.appearance-accent-options button[aria-pressed="true"]{outline:2px solid var(--app-accent);outline-offset:2px}
+.appearance-segmented{display:flex;gap:6px;padding:4px;border-radius:13px;background:var(--theme-surface-raised,#eeece5)}
+.appearance-segmented button{flex:1;min-height:36px;padding:5px 8px;border:1px solid transparent;border-radius:10px;background:transparent;color:var(--theme-muted,#77736b);font-size:10px;cursor:pointer}
+.appearance-segmented button.active{border-color:var(--theme-line,#e6e3dc);background:var(--theme-surface,#fff);color:var(--theme-text,#191817);box-shadow:0 1px 3px #0000000d}
+.appearance-segmented button:first-child{font-family:OnTrackInter,Arial,sans-serif}.appearance-segmented button:last-child{font-family:Georgia,serif}
+.appearance-dialog>footer{display:flex;justify-content:flex-end;padding-top:17px}
+.appearance-done{min-width:100px;height:39px;border:0;border-radius:22px;background:#191817;color:white;font-size:12px;font-weight:600;cursor:pointer}
+html[data-theme="dark"] .appearance-done{background:#f2efe8;color:#191817}
+html[data-theme="dark"] .appearance-open-button{background:var(--theme-surface);border-color:var(--theme-line);color:var(--theme-text)}
+html[data-theme="dark"] .appearance-choice-grid button{background:var(--theme-surface);border-color:var(--theme-line);color:var(--theme-text)}
+html[data-theme="dark"] .appearance-choice-grid button.selected{background:color-mix(in srgb,var(--app-accent) 24%,var(--theme-surface));border-color:var(--app-accent)}
+html[data-theme="dark"] .appearance-segmented{background:#191817}
+html[data-theme="dark"] .appearance-segmented button.active{background:var(--theme-surface-raised);color:var(--theme-text);border-color:var(--theme-line)}
+
+/* Fill dark-mode gaps in common app surfaces and controls. */
+html[data-theme="dark"] .platform-topbar,html[data-theme="dark"] .platform-main,html[data-theme="dark"] .platform-content-scroll,html[data-theme="dark"] .studio-scrollable-content{background:var(--theme-page);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .platform-topbar{border-bottom-color:var(--theme-line)}
+html[data-theme="dark"] .today-chip,html[data-theme="dark"] .selected-set-chip,html[data-theme="dark"] .guided-toggle.on{background:var(--theme-surface-raised);color:var(--theme-text)}
+html[data-theme="dark"] .platform-shell :is(.quick-action-card,.study-set-tile,.new-set-card,.material-tile,.overview-content-card,.course-empty-card,.activities-empty,.announcement-list article,.set-overview-card,.overview-sparky-card,.studyset-chat-rail,.studyset-chat-composer,.flashcard-face,.cards-table-container,.flashcard-controls-row button,.calendar-settings-popover,.calendar-syllabus-card){color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .platform-shell :is(.quick-action-card,.study-set-tile,.new-set-card,.material-tile,.overview-content-card,.course-empty-card,.activities-empty,.announcement-list article,.set-overview-card,.overview-sparky-card,.studyset-chat-rail,.studyset-chat-composer,.flashcard-face,.cards-table-container){background:var(--theme-panel)}
+html[data-theme="dark"] .platform-shell :is(input,textarea,select){background:var(--theme-input);color:var(--theme-text);border-color:var(--theme-line)}
+html[data-theme="dark"] .platform-shell :is(button,a):focus-visible{outline-color:var(--app-accent)}
+html[data-theme="dark"] .topbar-share,html[data-theme="dark"] .topbar-square-action,html[data-theme="dark"] .topbar-timer{background:var(--theme-surface-raised);color:var(--theme-text)}
+html[data-theme="dark"] .topbar-upgrade{background:#c6f0f0;color:#192222}
+html[data-theme="dark"] .rail-link:hover,html[data-theme="dark"] .rail-link.active{background:#343230;color:#fff}
+html[data-theme="dark"] .platform-shell :is(.home-section-heading h2,.home-title-row h1,.sets-page h1,.studio-scrollable-content h1,.studio-scrollable-content h2){color:var(--theme-text)}
+html[data-theme="dark"] .platform-shell :is(.home-prompt-box textarea,.sets-search input,.chat-panel-form textarea,.studyset-chat-composer textarea){background:transparent;color:var(--theme-text)}
+html[data-theme="dark"] .topbar-context,html[data-theme="dark"] .timer-session-row,html[data-theme="dark"] .today-chip{color:var(--theme-text)}
+@media(max-width:520px){.appearance-dialog{padding:19px;border-radius:18px}.appearance-section{padding-block:14px}.appearance-choice-grid button{height:52px;flex-direction:column;gap:4px;font-size:9px}.appearance-segmented button{font-size:9px;padding-inline:4px}}
+
+/* Treat text-size choices like browser zoom so the app reflows to the new viewport. */
+html[data-text-size="small"]{zoom:.94}
+html[data-text-size="large"]{zoom:1.06}
+@media(prefers-reduced-motion:reduce){.app-icon,.appearance-dialog,.appearance-backdrop{scroll-behavior:auto}}
+
+html[data-theme="dark"] .platform-shell :is(.calendar-mini-day.selected,.calendar-month-cell.today>span){background:var(--app-accent);color:#fff}
+html[data-theme="dark"] .platform-shell .study-unit-tabs>button.active{border-color:var(--app-accent);color:#e8d9ed}
+html[data-theme="dark"] .platform-shell .calendar-view-switch button.active{border-color:var(--app-accent);box-shadow:inset 0 0 0 1px var(--app-accent)}
+html[data-theme="dark"] .topbar-admin-tag{background:#3a2248;color:#f1d8fc;border-color:#5b3872}
+html[data-theme="dark"] .topbar-plan-badge{background:#2a2335;color:#edd8fb;border-color:#4b3d61}
+html[data-theme="dark"] .topbar-plan-badge.is-max{background:#edd8fb;color:#1d1626;border-color:#edd8fb}

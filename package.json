@@ -1,0 +1,51 @@
+{
+  "name": "ontrack",
+  "version": "1.0.0",
+  "description": "OnTrack AI learning platform",
+  "main": "backend/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix frontend\" \"nodemon backend/server.js\"",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "nodemon backend/server.js",
+    "create-admin": "node backend/scripts/createAdmin.js",
+    "build": "npm run build --prefix frontend",
+    "start": "npm run build && node backend/server.js",
+    "test": "node --test backend/tests/api.test.js backend/tests/plans.test.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write \"backend/**/*.js\" \"frontend/src/**/*.{js,jsx}\"",
+    "format:check": "prettier --check \"backend/**/*.js\" \"frontend/src/**/*.{js,jsx}\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "adm-zip": "^0.6.1",
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mammoth": "^1.13.0",
+    "mongoose": "^8.18.0",
+    "pdf-parse": "^1.1.1",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@vitejs/plugin-react": "^5.0.2",
+    "concurrently": "^9.2.1",
+    "eslint": "^9.39.5",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "nodemon": "^3.1.10",
+    "prettier": "^3.10.3",
+    "vite": "^7.1.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

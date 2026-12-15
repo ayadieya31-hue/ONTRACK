@@ -1,0 +1,604 @@
+/* Checkout, billing history and receipts. Reuses the upgrade modal's colours and type. */
+
+.billing-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.topbar-trial-badge span {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Checkout panel (inside the upgrade modal) */
+.checkout-modal {
+  width: min(480px, 100%);
+  grid-template-columns: 1fr;
+}
+
+.checkout-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.checkout-panel .upgrade-modal-head {
+  margin-bottom: 0;
+}
+
+.checkout-back-btn {
+  border: none;
+  background: transparent;
+  color: #5b554e;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 6px 8px 6px 0;
+}
+
+.checkout-back-btn:hover:not(:disabled) {
+  color: #181614;
+}
+
+.checkout-title,
+.checkout-success h2,
+.billing-return h1 {
+  margin: 0;
+  font-family: var(--font-serif, 'Instrument Serif', Georgia, serif);
+  font-size: 27px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: #181614;
+}
+
+.checkout-muted {
+  margin: 0;
+  font-size: 12.5px;
+  color: #7c756c;
+}
+
+.checkout-summary {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #eae4da;
+  background: #fbf9f5;
+  display: grid;
+  gap: 8px;
+}
+
+.checkout-summary > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 13px;
+  color: #2f2c27;
+}
+
+.checkout-summary dt,
+.checkout-summary dd {
+  margin: 0;
+}
+
+.checkout-summary dt strong {
+  display: block;
+  font-size: 13.5px;
+  color: #181614;
+}
+
+.checkout-summary dt small {
+  display: block;
+  font-size: 11.5px;
+  color: #787066;
+}
+
+.checkout-summary dd {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.checkout-summary .is-discount {
+  color: #047857;
+}
+
+.checkout-summary .is-total {
+  padding-top: 8px;
+  border-top: 1px solid #e7e1d7;
+  font-size: 14px;
+  font-weight: 700;
+  color: #181614;
+}
+
+.checkout-summary .is-total dd {
+  font-weight: 800;
+}
+
+.checkout-terms {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: #7c756c;
+}
+
+.checkout-test-note {
+  font-weight: 500;
+  margin: 0;
+}
+
+.checkout-test-note ul {
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 3px;
+}
+
+.checkout-test-note li {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 11.5px;
+}
+
+.checkout-test-card {
+  border: 1px dashed #c9a6e0;
+  background: #ffffff;
+  color: #4f2066;
+  border-radius: 6px;
+  padding: 1px 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11.5px;
+  cursor: pointer;
+}
+
+.checkout-form {
+  display: grid;
+  gap: 10px;
+}
+
+.checkout-field {
+  display: grid;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #4b4640;
+}
+
+.checkout-field input {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd6ca;
+  background: #ffffff;
+  color: #181614;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.checkout-field input:focus {
+  outline: none;
+  border-color: #2b2723;
+  box-shadow: 0 0 0 3px rgba(102, 51, 153, 0.16);
+}
+
+.checkout-card-input {
+  position: relative;
+}
+
+.checkout-card-input input {
+  padding-right: 92px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}
+
+.checkout-brand {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: #f3efe8;
+  color: #3b3631;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.checkout-field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.checkout-form .upgrade-error-banner {
+  margin: 0;
+}
+
+.checkout-link-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.checkout-success {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 6px;
+  padding: 8px 0 4px;
+}
+
+.checkout-success p {
+  margin: 0;
+  font-size: 13px;
+  color: #5d574f;
+}
+
+.checkout-success-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+/* Settings: subscription tab */
+.billing-status-line {
+  margin: 8px 0 0;
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.billing-status-line.is-trial {
+  background: #f5ebfc;
+  color: #4f2066;
+}
+
+.billing-status-line.is-active {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.billing-status-line.is-ended {
+  background: #fff7ed;
+  color: #b45309;
+}
+
+.billing-card {
+  margin-top: 14px;
+}
+
+.billing-card-title {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.billing-method {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.billing-method small {
+  color: #7c756c;
+  font-size: 12px;
+}
+
+.billing-card-chip {
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: #1d1924;
+  color: #f6e7ff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.billing-empty {
+  margin: 0;
+  font-size: 13px;
+  color: #6b675f;
+}
+
+.billing-history-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.billing-history-table th,
+.billing-history-table td {
+  text-align: left;
+  padding: 9px 8px;
+  border-bottom: 1px solid #efebe3;
+  vertical-align: top;
+}
+
+.billing-history-table th {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #777066;
+}
+
+.billing-history-table td small {
+  display: block;
+  font-size: 11px;
+  color: #8a8379;
+}
+
+.billing-history-table tr:last-child td {
+  border-bottom: none;
+}
+
+.billing-paid-pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #ecfdf5;
+  color: #047857;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.billing-receipt-link {
+  color: #4f2066;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.billing-receipt-link:hover {
+  text-decoration: underline;
+}
+
+/* Receipt and Stripe return pages */
+.receipt-page {
+  min-height: 100vh;
+  background: #f6f3ee;
+  padding: 32px 20px 60px;
+  box-sizing: border-box;
+}
+
+.receipt-toolbar {
+  width: min(720px, 100%);
+  margin: 0 auto 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.receipt-back {
+  color: #4b4640;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.receipt-print {
+  padding: 0 20px;
+}
+
+.receipt-sheet {
+  width: min(720px, 100%);
+  margin: 0 auto;
+  background: #ffffff;
+  color: #1b1917;
+  border: 1px solid #e7e1d7;
+  border-radius: 18px;
+  padding: 32px;
+  box-sizing: border-box;
+  box-shadow: 0 12px 40px rgba(17, 14, 24, 0.06);
+}
+
+.receipt-loading {
+  font-size: 14px;
+  color: #6b675f;
+}
+
+.receipt-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #efebe3;
+}
+
+.receipt-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+}
+
+.receipt-brand img {
+  width: 34px;
+  height: 34px;
+}
+
+.receipt-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.receipt-meta h1 {
+  margin: 0;
+  font-family: var(--font-serif, 'Instrument Serif', Georgia, serif);
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.receipt-facts {
+  margin: 20px 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px 24px;
+}
+
+.receipt-facts dt {
+  font-size: 11.5px;
+  color: #7c756c;
+  margin-bottom: 3px;
+}
+
+.receipt-facts dd {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.receipt-facts dd small {
+  display: block;
+  font-weight: 400;
+  color: #6b675f;
+}
+
+.receipt-lines {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+.receipt-lines th,
+.receipt-lines td {
+  text-align: left;
+  padding: 10px 6px;
+  border-bottom: 1px solid #efebe3;
+}
+
+.receipt-lines th {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #777066;
+}
+
+.receipt-lines th:last-child,
+.receipt-lines td:last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.receipt-lines tfoot td {
+  border-bottom: none;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.receipt-note {
+  margin: 22px 0 0;
+  font-size: 12px;
+  color: #7c756c;
+}
+
+.billing-return {
+  text-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  margin-top: 10vh;
+}
+
+.billing-return p {
+  margin: 0;
+  font-size: 14px;
+  color: #5d574f;
+}
+
+.billing-return-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.billing-return .upgrade-btn-primary,
+.billing-return .upgrade-btn-secondary {
+  min-width: 160px;
+}
+
+@media print {
+  .receipt-page {
+    background: #ffffff;
+    padding: 0;
+  }
+
+  .receipt-toolbar {
+    display: none;
+  }
+
+  .receipt-sheet {
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .receipt-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .billing-history-table th:nth-child(4),
+  .billing-history-table td:nth-child(4) {
+    display: none;
+  }
+}
+
+/* Dark theme */
+html[data-theme='dark'] .checkout-title,
+html[data-theme='dark'] .checkout-success h2,
+html[data-theme='dark'] .checkout-summary dt strong,
+html[data-theme='dark'] .checkout-summary .is-total,
+html[data-theme='dark'] .checkout-field input {
+  color: #f3eef8;
+}
+
+html[data-theme='dark'] .checkout-summary {
+  background: #25212e;
+  border-color: #373142;
+}
+
+html[data-theme='dark'] .checkout-summary > div,
+html[data-theme='dark'] .checkout-field,
+html[data-theme='dark'] .checkout-back-btn,
+html[data-theme='dark'] .checkout-success p {
+  color: #d9d1e4;
+}
+
+html[data-theme='dark'] .checkout-field input {
+  background: #25212e;
+  border-color: #3e374d;
+}
+
+html[data-theme='dark'] .checkout-brand {
+  background: #3b3549;
+  color: #f3eef8;
+}
+
+html[data-theme='dark'] .billing-history-table th,
+html[data-theme='dark'] .billing-history-table td {
+  border-bottom-color: #312c3c;
+}
+
+html[data-theme='dark'] .billing-receipt-link {
+  color: #e2c4f6;
+}
