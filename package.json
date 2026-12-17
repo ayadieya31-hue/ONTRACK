@@ -12,9 +12,7 @@
     "start": "npm run build && node backend/server.js",
     "test": "node --test backend/tests/api.test.js backend/tests/plans.test.js",
     "lint": "eslint .",
-    "lint:fix": "eslint . --fix",
-    "format": "prettier --write \"backend/**/*.js\" \"frontend/src/**/*.{js,jsx}\"",
-    "format:check": "prettier --check \"backend/**/*.js\" \"frontend/src/**/*.{js,jsx}\""
+    "lint:fix": "eslint . --fix"
   },
   "keywords": [
     "education",
@@ -52,7 +50,6 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "globals": "^17.15.0",
     "nodemon": "^3.1.10",
-    "prettier": "^3.10.3",
     "vite": "^7.1.5"
   },
   "engines": {

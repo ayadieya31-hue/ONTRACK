@@ -108,7 +108,7 @@ flowchart LR
 | Auth and security | JWT in HTTP-only cookies, bcrypt, rate limiting, input validation, security headers |
 | File parsing | pdf-parse, mammoth (Word), adm-zip |
 | AI | OpenRouter, OpenAI-compatible APIs, Ollama (local), Gemini for video |
-| Tooling | ESLint, Prettier, Node test runner, nodemon, concurrently |
+| Tooling | ESLint, Node test runner, nodemon, concurrently |
 
 ## Getting started
 
@@ -160,7 +160,6 @@ npm run create-admin
 | `npm start` | Build the frontend, then start the API server |
 | `npm test` | Run the backend API and plan tests |
 | `npm run lint` | Run ESLint |
-| `npm run format:check` | Check formatting with Prettier |
 
 ## Project structure
 
@@ -195,7 +194,7 @@ ONTRACK/
 
 ## Security and configuration
 
-- Real credentials live only in a local `.env` file, which Git ignores. `.env.example` documents every setting with safe placeholder values.
+- Real credentials live only in a local `.env` file that is never committed. `.env.example` documents every setting with safe placeholder values.
 - Passwords are hashed with bcrypt, and sessions use a signed JWT in an HTTP-only cookie.
 - Authentication and AI endpoints are rate limited, and request bodies are validated before they reach controllers.
 - Payments run in **Stripe test mode** only, so no real charges are made.
