@@ -8,6 +8,8 @@
 
 Upload &nbsp;·&nbsp; Study &nbsp;·&nbsp; Plan
 
+*A project by **Eya Ayadi** and **Eya Ben Mouaddeb***
+
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-20+-339933?logo=nodedotjs&logoColor=white)
@@ -206,6 +208,13 @@ npm test
 ```
 
 The backend tests use Node's built-in test runner and do not need a production database.
+
+## Authors
+
+OnTrack was designed and built by:
+
+- **Eya Ayadi**
+- **Eya Ben Mouaddeb**
 
 ## License
 
