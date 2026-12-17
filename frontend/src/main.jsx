@@ -14,7 +14,7 @@ import './styles/app.css';
 import './styles/platform.css';
 import './styles/settings.css';
 import './styles/site.css';
-import './styles/clone.css';
+import './styles/landing.css';
 import './styles/auth.css';
 import './styles/timer.css';
 import './styles/calendar.css';

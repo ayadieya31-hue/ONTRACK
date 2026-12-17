@@ -6,3 +6,13 @@ dist/
 npm-debug.log*
 backup-*/
 skills/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and coverage
+*.log
+coverage/
